@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://gotjr2.github.io/sungjin-studio-showcase/sitemap.xml
+Sitemap: https://editnerdman.github.io/caption-tools/sitemap.xml
